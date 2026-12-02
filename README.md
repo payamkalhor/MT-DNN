@@ -17,9 +17,9 @@ Molecular structures are represented using Morgan fingerprints generated from SM
 | `BO.py` | Implements multi-objective Bayesian optimisation (written by Luca Torresi, see Attribution). |
 | `dataset_utils.py` | Provides dataset splitting and cross-validation utilities. |
 | `print_pareto_front.py` | Analyses and exports the Pareto-optimal solutions. |
-| `smiles.csv` | Molecular structures represented as SMILES strings. |
-| `solubilities.csv` | Target values for the 19 prediction tasks. |
-| `Normalized_features.csv` | Precomputed molecular features. |
+| `smiles.csv` | (Not stored here; available on Zenodo.) Molecular structures represented as SMILES strings. |
+| `solubilities.csv` | (Not stored here; available on Zenodo.) Target values for the prediction tasks. |
+| `Normalized_features.csv` | (Not stored here; available on Zenodo.) Precomputed molecular features. |
 
 ## Related repositories
 
