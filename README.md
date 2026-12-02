@@ -47,6 +47,8 @@ The implementation uses Python and the following main packages:
 - Matplotlib
 
 Compatible package versions may be required, particularly for BoTorch and GPyTorch, because their APIs have changed between releases.
+The experiments were run with Python 3.10.6, TensorFlow 2.9.1, PyTorch 1.10.2, BoTorch 0.6.2,
+GPyTorch 1.8.1, RDKit 2022.09.1, scikit-learn 1.1.1, NumPy 1.23.1 and pandas 2.1.4.
 
 ## Input Data
 
